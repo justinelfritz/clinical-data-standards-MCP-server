@@ -1,0 +1,38 @@
+[project]
+name = "clinical-standards-mcp"
+version = "0.1.0"
+description = "MCP server exposing CDISC SDTM/ADaM metadata, controlled terminology and conformance checks to AI agents"
+readme = "README.md"
+authors = [
+    { name = "Justin Elfritz", email = "justin.elfritz@gmail.com" }
+]
+requires-python = ">=3.10"
+license = "MIT"
+keywords = ["mcp", "cdisc", "sdtm", "adam", "clinical-trials", "validation"]
+dependencies = [
+    "mcp>=2.3,<3",
+    "pandas>=2.3.3",
+]
+
+[project.scripts]
+clinical-standards-mcp = "clinical_standards_mcp.server:main"
+
+[build-system]
+requires = ["uv_build>=0.12.4,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

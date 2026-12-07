@@ -1,0 +1,32 @@
+{
+  "package": "SDTM/ADaM Controlled Terminology (illustrative subset)",
+  "notice": "A small, hand-curated subset of NCI-EVS CDISC Controlled Terminology for demonstration. Codelists are incomplete; use an official CT package for submission work.",
+  "codelists": {
+    "NY": {"code": "C66742", "name": "No Yes Response", "extensible": false, "terms": ["N", "Y", "U", "NA"]},
+    "SEX": {"code": "C66731", "name": "Sex", "extensible": false, "terms": {"F": "Female", "M": "Male", "U": "Unknown", "UNDIFFERENTIATED": "Undifferentiated"}},
+    "RACE": {"code": "C74457", "name": "Race", "extensible": false, "terms": ["AMERICAN INDIAN OR ALASKA NATIVE", "ASIAN", "BLACK OR AFRICAN AMERICAN", "NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER", "WHITE", "MULTIPLE", "NOT REPORTED", "UNKNOWN"]},
+    "ETHNIC": {"code": "C66790", "name": "Ethnic Group", "extensible": false, "terms": ["HISPANIC OR LATINO", "NOT HISPANIC OR LATINO", "NOT REPORTED", "UNKNOWN"]},
+    "AGEU": {"code": "C66781", "name": "Age Unit", "extensible": false, "terms": ["YEARS", "MONTHS", "WEEKS", "DAYS", "HOURS"]},
+    "ARMNULRS": {"code": "C142179", "name": "Arm Null Reason", "extensible": true, "terms": ["SCREEN FAILURE", "NOT ASSIGNED", "ASSIGNED, NOT TREATED", "UNPLANNED TREATMENT"]},
+    "AESEV": {"code": "C66769", "name": "Severity/Intensity Scale for Adverse Events", "extensible": false, "terms": ["MILD", "MODERATE", "SEVERE"]},
+    "OUT": {"code": "C66768", "name": "Outcome of Event", "extensible": false, "terms": ["FATAL", "NOT RECOVERED/NOT RESOLVED", "RECOVERED/RESOLVED", "RECOVERED/RESOLVED WITH SEQUELAE", "RECOVERING/RESOLVING", "UNKNOWN"]},
+    "ACN": {"code": "C66767", "name": "Action Taken with Study Treatment", "extensible": false, "terms": ["DOSE INCREASED", "DOSE NOT CHANGED", "DOSE RATE REDUCED", "DOSE REDUCED", "DRUG INTERRUPTED", "DRUG WITHDRAWN", "NOT APPLICABLE", "UNKNOWN"]},
+    "ND": {"code": "C66789", "name": "Not Done", "extensible": false, "terms": ["NOT DONE"]},
+    "NRIND": {"code": "C78736", "name": "Reference Range Indicator", "extensible": true, "terms": ["NORMAL", "LOW", "HIGH", "ABNORMAL"]},
+    "EPOCH": {"code": "C99079", "name": "Epoch", "extensible": true, "terms": ["SCREENING", "RUN-IN", "TREATMENT", "FOLLOW-UP"]},
+    "POSITION": {"code": "C71148", "name": "Position", "extensible": true, "terms": ["SITTING", "STANDING", "SUPINE"]},
+    "ROUTE": {"code": "C66729", "name": "Route of Administration", "extensible": true, "terms": ["ORAL", "INTRAVENOUS", "SUBCUTANEOUS", "INTRAMUSCULAR", "TOPICAL", "TRANSDERMAL", "INHALATION"]},
+    "FRM": {"code": "C66726", "name": "Pharmaceutical Dosage Form", "extensible": true, "terms": ["TABLET", "CAPSULE", "INJECTION", "SOLUTION", "PATCH", "CREAM", "SUSPENSION"]},
+    "FREQ": {"code": "C71113", "name": "Frequency", "extensible": true, "terms": {"QD": "Daily", "BID": "Twice per day", "TID": "Three times per day", "QID": "Four times per day", "ONCE": "One time", "PRN": "As needed", "QW": "Every week"}},
+    "UNIT": {"code": "C71620", "name": "Unit", "extensible": true, "terms": ["mg", "g", "ug", "mL", "%", "g/L", "g/dL", "mg/dL", "mmol/L", "umol/L", "U/L", "10^9/L", "10^12/L"]},
+    "VSRESU": {"code": "C66770", "name": "Units for Vital Signs Results", "extensible": true, "terms": ["mmHg", "beats/min", "breaths/min", "C", "F", "kg", "LB", "cm", "in", "kg/m2"]},
+    "VSTESTCD": {"code": "C66741", "name": "Vital Signs Test Code", "extensible": true, "terms": {"SYSBP": "Systolic Blood Pressure", "DIABP": "Diastolic Blood Pressure", "PULSE": "Pulse Rate", "RESP": "Respiratory Rate", "TEMP": "Temperature", "HEIGHT": "Height", "WEIGHT": "Weight", "BMI": "Body Mass Index"}},
+    "VSTEST": {"code": "C67153", "name": "Vital Signs Test Name", "extensible": true, "terms": ["Systolic Blood Pressure", "Diastolic Blood Pressure", "Pulse Rate", "Respiratory Rate", "Temperature", "Height", "Weight", "Body Mass Index"]},
+    "LBTESTCD": {"code": "C65047", "name": "Laboratory Test Code", "extensible": true, "terms": {"ALT": "Alanine Aminotransferase", "AST": "Aspartate Aminotransferase", "ALB": "Albumin", "BILI": "Bilirubin", "CREAT": "Creatinine", "GLUC": "Glucose", "HGB": "Hemoglobin", "PLAT": "Platelets", "WBC": "Leukocytes", "SODIUM": "Sodium", "K": "Potassium"}},
+    "LBTEST": {"code": "C67154", "name": "Laboratory Test Name", "extensible": true, "terms": ["Alanine Aminotransferase", "Aspartate Aminotransferase", "Albumin", "Bilirubin", "Creatinine", "Glucose", "Hemoglobin", "Platelets", "Leukocytes", "Sodium", "Potassium"]},
+    "NCOMPLT": {"code": "C66727", "name": "Completion/Reason for Non-Completion", "extensible": true, "terms": ["ADVERSE EVENT", "COMPLETED", "DEATH", "LACK OF EFFICACY", "LOST TO FOLLOW-UP", "PHYSICIAN DECISION", "PROTOCOL DEVIATION", "SCREEN FAILURE", "STUDY TERMINATED BY SPONSOR", "WITHDRAWAL BY SUBJECT"]},
+    "DSCAT": {"code": "C74558", "name": "Category for Disposition Event", "extensible": false, "terms": ["DISPOSITION EVENT", "PROTOCOL MILESTONE", "OTHER EVENT"]},
+    "DOMAIN": {"code": "C66734", "name": "SDTM Domain Abbreviation", "extensible": true, "terms": {"DM": "Demographics", "AE": "Adverse Events", "CM": "Concomitant/Prior Medications", "EX": "Exposure", "DS": "Disposition", "LB": "Laboratory Test Results", "VS": "Vital Signs", "MH": "Medical History"}},
+    "COUNTRY": {"code": "ISO 3166-1 alpha-3", "name": "Country", "extensible": true, "external": true, "terms": ["USA", "CAN", "MEX", "GBR", "DEU", "FRA", "ESP", "ITA", "NLD", "BEL", "POL", "CHE", "SWE", "JPN", "CHN", "KOR", "IND", "AUS", "BRA", "ARG", "ZAF"]}
+  }
+}

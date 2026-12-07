@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "clinical-standards": {
+      "command": "uv",
+      "args": ["run", "clinical-standards-mcp"],
+      "env": { "CLINICAL_DATA_DIR": "examples/sample_study" }
+    }
+  }
+}
